@@ -1,0 +1,30 @@
+1. What is an arrow function?
+An arrow function is a shorter way to write functions in JavaScript.
+
+Example:
+const add = (a, b) => a + b;
+
+2. What does destructuring do?
+Destructuring allows you to extract values from arrays or objects.
+
+Example:
+const person = { name: "John", age: 20 };
+const { name, age } = person;
+
+3. What is the spread operator used for?
+The spread operator (...) is used to copy or combine arrays and objects.
+
+Example:
+const nums = [1, 2, 3];
+const newNums = [...nums, 4];
+
+4. Write a ternary operator example.
+const age = 18;
+const result = age >= 18 ? "Adult" : "Minor";
+
+5. What does this do?
+const names = ['Alice', 'Bob'];
+const greetings = names.map(name => `Hello ${name}`);
+
+Explanation:
+It uses the map method to create a new array where each name is turned into a greeting message.
